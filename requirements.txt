@@ -1,0 +1,5 @@
+openai-whisper
+customtkinter
+pydub
+torch
+ffmpeg-python
